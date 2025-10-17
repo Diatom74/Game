@@ -7,7 +7,7 @@ const restartBtn = document.querySelector('#restart-btn')
 let timeId = null;
 let hitPosition;
 let result = 0;
-let currentTime =10;
+let currentTime =30;
 
 function randomSquare() {
     squares.forEach((square) => {
