@@ -1,0 +1,19 @@
+#grid{
+    width: 600px;
+    height: 600px;
+    display: flex;
+    flex-wrap: wrap;
+    
+}
+
+.square {
+    width: 200px;
+    height: 200px;
+    border: solid 1px black;
+    box-sizing: border-box;
+}
+
+.mole {
+    background-image: url("./mole-king-9625989_1280.png");
+    background-size: cover;
+}
